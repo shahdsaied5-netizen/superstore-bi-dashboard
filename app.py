@@ -25,7 +25,7 @@ st.set_page_config(
 @st.cache_data
 def load_data() -> pd.DataFrame:
     """Load the Sample Superstore dataset shipped inside this repo."""
-    df = pd.read_csv("data/superstore.csv")  # relative path
+    df = pd.read_csv("data/superstore-56eb08bd.csv(1).txt")  # relative path
     # Dates are M/D/YYYY or M/D/YY depending on the row; "mixed" handles both.
     df["Order Date"] = pd.to_datetime(
         df["Order Date"], format="mixed", dayfirst=False
